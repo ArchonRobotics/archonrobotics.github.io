@@ -4,7 +4,7 @@ Source: [开源github page素材](https://yuanceai.feishu.cn/wiki/Ehtpw8OgTiCMBt
 
 The input/reconstruction labels follow the source document. Each GIF contains the full source clip at its original speed, without trimming, cropping, or reverse playback. Encoding: 400 × 225, 10 fps, 64-color palette, no audio, infinite loop. Timing is rounded to 0.1 seconds.
 
-The README embeds the short previews below and links to full MP4 playback. The original full GIFs remain available for archival use.
+The README embeds only the PICO input and Noitom PN Link input previews, labeled by device, and links to full MP4 playback. Reconstruction variants remain available in this catalog. The original full GIFs remain available for archival use.
 
 | Demo | GIF | Duration | Size (MB) | Original attachment |
 | --- | --- | ---: | ---: | --- |
@@ -26,4 +26,4 @@ The full MP4s are derived from the existing full GIFs above, not the original ca
 | Noitom PN Link · Input | 16–24 s | [Preview](teleop-pnl-input-preview.gif) (1.01 MB) | [Watch full demo](https://archonrobotics.github.io/Anchor1/teleop-pnl-input-full.mp4) (3.42 MB) | 116.3 s |
 | Noitom PN Link · Reconstruction | 16–24 s | [Preview](teleop-pnl-reconstruction-preview.gif) (1.28 MB) | [Watch full demo](https://archonrobotics.github.io/Anchor1/teleop-pnl-reconstruction-full.mp4) (3.36 MB) | 110.6 s |
 
-All four README previews total 4.52 MB, versus 65.46 MB for the original full GIFs (93.1% less). Full MP4s load only when opened, and total 9.70 MB. Sizes use decimal MB.
+The two previews embedded in the README total 2.12 MB, versus 65.46 MB for the previous four full GIF embeds (96.8% less). All four generated previews total 4.52 MB. Full MP4s load only when opened: the two linked input demos total 4.86 MB, and all four MP4s total 9.70 MB. Sizes use decimal MB.
